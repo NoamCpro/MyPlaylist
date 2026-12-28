@@ -1,6 +1,6 @@
 package com.example.myplaylist;
 
-import android.content.Intent;
+import  android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -28,6 +28,11 @@ public class SongActivity extends AppCompatActivity {
         Intent intent = getIntent();
         TextView tvSongTitle = findViewById(R.id.tvSongTitle);
         TextView tvSongArtist = findViewById(R.id.tvSongArtist);
+        TextView tvSongGenre = findViewById(R.id.tvSongGenre);
+        TextView tvSongDuration = findViewById(R.id.tvSongDuration);
+
+        tvSongGenre.setText("Genre: " + getIntent().getStringExtra("genre"));
+        tvSongDuration.setText("Length: " + getIntent().getStringExtra("duration"));
 
         String song = intent.getStringExtra("title");
         String artist = intent.getStringExtra("artist");

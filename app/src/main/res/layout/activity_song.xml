@@ -21,6 +21,21 @@
         android:text=""
         android:id="@+id/tvSongArtist"/>
 
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvSongGenre"
+        android:text=""
+        android:textSize="18sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvSongDuration"
+        android:text=""
+        android:textSize="18sp"/>
+
+
 
     <Button
         android:layout_width="wrap_content"
